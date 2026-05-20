@@ -38,8 +38,6 @@ const PAGE_FILTER_KEYS = ['page', 'entry_page', 'exit_page']
 const INITIAL_VISIBLE_CANDIDATES = 10
 const SHOW_MORE_INCREMENT = 10
 const MIN_GRID_COLUMNS = 3
-const PRELOAD_MAX_STEPS = 2
-const PRELOAD_MAX_CANDIDATES = 50
 
 const EMPTY_JOURNEY_STATE = {
   steps: [],
